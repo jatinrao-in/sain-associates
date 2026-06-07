@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Consultation | Sain Associates</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+        body {
+            background-color: #fbf9f9;
+        }
+        /* Custom form styling for "Signature Line" effect */
+        .input-signature {
+            border-top: none;
+            border-left: none;
+            border-right: none;
+            border-bottom: 1px solid #000000;
+            background: transparent;
+            padding-left: 0;
+            padding-right: 0;
+            border-radius: 0;
+        }
+        .input-signature:focus {
+            outline: none;
+            box-shadow: none;
+            border-bottom: 2px solid #000000;
+            ring: 0;
+        }
+    </style>
+<link rel="icon" href="favicon.ico" sizes="any"/>
+<link rel="stylesheet" href="tailwind.css"/>
+<link rel="stylesheet" href="sitewide.css"/>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- TopNavBar -->
+<header class="site-header bg-background border-b border-outline-variant w-full top-0 left-0 z-50" id="main-header">
+<nav class="site-nav flex justify-between items-center px-margin-mobile md:px-margin-desktop py-unit h-16 w-full max-w-container-max mx-auto">
+<a class="site-brand font-display-lg text-headline-sm tracking-tighter text-primary" href="index.html">Sain Associates</a>
+<div class="site-nav-links hidden md:flex items-center gap-gutter">
+<a class="site-nav-link font-body-md text-label-caps uppercase transition-colors duration-300 px-2 py-1 text-secondary hover:text-primary" href="about.html">About</a>
+<a class="site-nav-link font-body-md text-label-caps uppercase transition-colors duration-300 px-2 py-1 text-secondary hover:text-primary" href="services.html">Services</a>
+<a class="site-nav-link font-body-md text-label-caps uppercase transition-colors duration-300 px-2 py-1 text-secondary hover:text-primary" href="team.html">Team</a>
+<a class="site-nav-link font-body-md text-label-caps uppercase transition-colors duration-300 px-2 py-1 text-secondary hover:text-primary" href="contact.html">Contact</a>
+<a class="site-nav-link font-body-md text-label-caps uppercase transition-colors duration-300 px-2 py-1 text-primary font-bold border-b border-primary border border-primary px-6 py-2 hover:bg-primary hover:text-on-primary" href="consulatat.html">Consultation</a>
+</div>
+<button class="site-menu-toggle md:hidden" id="menu-toggle" type="button" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+<span class="hamburger-box">
+<span class="hamburger-line"></span>
+<span class="hamburger-line"></span>
+<span class="hamburger-line"></span>
+</span>
+</button>
+</nav>
+<div class="site-mobile-menu fixed inset-0 bg-background z-50 md:hidden flex flex-col items-center justify-center space-y-7 p-6" id="mobile-menu" aria-hidden="true">
+<button class="site-menu-close absolute top-6 right-6 text-primary" id="menu-close" type="button" aria-label="Close menu">
+<span class="material-symbols-outlined">close</span>
+</button>
+<a class="site-brand font-headline-sm text-headline-sm uppercase tracking-widest text-primary mb-6" href="index.html">Sain Associates</a>
+<a class="site-mobile-link mobile-link font-body-lg text-2xl transition-colors text-secondary hover:text-primary" href="index.html">Home</a>
+<a class="site-mobile-link mobile-link font-body-lg text-2xl transition-colors text-secondary hover:text-primary" href="about.html">About</a>
+<a class="site-mobile-link mobile-link font-body-lg text-2xl transition-colors text-secondary hover:text-primary" href="services.html">Services</a>
+<a class="site-mobile-link mobile-link font-body-lg text-2xl transition-colors text-secondary hover:text-primary" href="team.html">Team</a>
+<a class="site-mobile-link mobile-link font-body-lg text-2xl transition-colors text-secondary hover:text-primary" href="contact.html">Contact</a>
+<a class="site-mobile-link mobile-link font-body-lg text-2xl transition-colors text-primary font-bold site-mobile-cta font-label-caps text-label-caps uppercase" href="consulatat.html">Consultation</a>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-desktop py-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-end">
+<div class="md:col-span-7">
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-unit text-primary">
+                        Secure Your Legal Path.
+                    </h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl">
+                        Schedule an initial consultation with our senior partners to discuss the complexities of your case. We provide surgical precision in legal strategy and unwavering representation.
+                    </p>
+</div>
+<div class="md:col-span-5 flex flex-col items-end">
+<div class="text-right">
+<span class="font-label-caps text-label-caps text-primary block mb-2">NEXT AVAILABLE</span>
+<p class="font-headline-sm text-headline-sm text-primary">Oct 24, 2024 — 09:00 AM</p>
+</div>
+</div>
+</div>
+<div class="mt-12 border-b-2 border-primary w-full"></div>
+</section>
+<!-- Booking & Inquiry Form -->
+<section class="max-w-container-max mx-auto px-margin-desktop pb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Context / Instructions Column -->
+<div class="md:col-span-4 space-y-12">
+<div>
+<h3 class="font-label-caps text-label-caps text-primary mb-4">CONFIDENTIALITY NOTICE</h3>
+<p class="font-body-md text-body-md text-secondary">
+                            All information shared through this portal is encrypted and treated with absolute solicitor-client privilege. Your data is stored on air-gapped secure servers.
+                        </p>
+</div>
+<div class="aspect-[4/5] bg-surface-container overflow-hidden">
+<img alt="Professional legal environment" class="w-full h-full object-cover" data-alt="An ultra-minimalist, high-end law office interior featuring a sleek black marble desk and a single designer chair. The room is flooded with bright, natural sunlight from floor-to-ceiling windows, creating a clean light-mode atmosphere. A single silver fountain pen rests on a pristine white notepad. The visual style is architectural, monochromatic, and evokes a sense of high-stakes precision and calm authority." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlCIVpKfHDAznuGrY5ivCdfVCODG7iSS5AALsVH3RCRydpjLejaLMCvaF47N7qGMZcnh4-9oaGAGTzEibKLvyDyIOXTTeFQQDK_7lazI_QM9knhOANzaUy4lciNC9eih36UC-27mOl1XZ8FcUirDDjyOYmG0fD4hOZ6YhjtsvC_Ev_S_16XwpteQNYdKKpSDJl3qsijVGSQBYy24upp7jl-0DzKMV5kE4yYj59QVJrdkF6rcE1R9cJFK_3O9ge9AFPFc0HtkaY8e0"/>
+</div>
+<div>
+<h3 class="font-label-caps text-label-caps text-primary mb-4">GLOBAL REACH</h3>
+<p class="font-body-md text-body-md text-secondary">
+                            We offer consultations in-person at our central chambers or via secure high-definition telepresence.
+                        </p>
+</div>
+</div>
+<!-- Form Column -->
+<div class="md:col-span-8 md:pl-gutter">
+<form class="space-y-12" id="consultationForm">
+<!-- Practice Area Selection -->
+<div>
+<span class="font-label-caps text-label-caps text-primary mb-6 block">01. AREA OF INQUIRY</span>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<label class="group cursor-pointer">
+<input checked="" class="hidden peer" name="practice" type="radio"/>
+<div class="border border-outline p-4 peer-checked:bg-primary peer-checked:text-on-primary transition-all duration-300">
+<p class="font-label-caps text-label-caps">Corporate Law</p>
+</div>
+</label>
+<label class="group cursor-pointer">
+<input class="hidden peer" name="practice" type="radio"/>
+<div class="border border-outline p-4 peer-checked:bg-primary peer-checked:text-on-primary transition-all duration-300">
+<p class="font-label-caps text-label-caps">Private Wealth</p>
+</div>
+</label>
+<label class="group cursor-pointer">
+<input class="hidden peer" name="practice" type="radio"/>
+<div class="border border-outline p-4 peer-checked:bg-primary peer-checked:text-on-primary transition-all duration-300">
+<p class="font-label-caps text-label-caps">Intellectual Property</p>
+</div>
+</label>
+<label class="group cursor-pointer">
+<input class="hidden peer" name="practice" type="radio"/>
+<div class="border border-outline p-4 peer-checked:bg-primary peer-checked:text-on-primary transition-all duration-300">
+<p class="font-label-caps text-label-caps">Civil Litigation</p>
+</div>
+</label>
+<label class="group cursor-pointer">
+<input class="hidden peer" name="practice" type="radio"/>
+<div class="border border-outline p-4 peer-checked:bg-primary peer-checked:text-on-primary transition-all duration-300">
+<p class="font-label-caps text-label-caps">Mergers &amp; Acquisitions</p>
+</div>
+</label>
+<label class="group cursor-pointer">
+<input class="hidden peer" name="practice" type="radio"/>
+<div class="border border-outline p-4 peer-checked:bg-primary peer-checked:text-on-primary transition-all duration-300">
+<p class="font-label-caps text-label-caps">International Trade</p>
+</div>
+</label>
+</div>
+</div>
+<!-- Personal Information -->
+<div>
+<span class="font-label-caps text-label-caps text-primary mb-6 block">02. IDENTIFICATION</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter gap-y-10">
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-secondary mb-2" for="name">FULL LEGAL NAME</label>
+<input class="input-signature font-body-lg text-primary" id="name" placeholder="Mr./Ms. John Doe" required="" type="text"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-secondary mb-2" for="email">SECURE EMAIL ADDRESS</label>
+<input class="input-signature font-body-lg text-primary" id="email" placeholder="name@domain.com" required="" type="email"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-secondary mb-2" for="phone">CONTACT NUMBER</label>
+<input class="input-signature font-body-lg text-primary" id="phone" placeholder="+1 (000) 000-0000" type="tel"/>
+</div>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-secondary mb-2" for="company">ORGANIZATION / FIRM</label>
+<input class="input-signature font-body-lg text-primary" id="company" placeholder="Optional" type="text"/>
+</div>
+</div>
+</div>
+<!-- Inquiry Details -->
+<div>
+<span class="font-label-caps text-label-caps text-primary mb-6 block">03. BRIEF OF MATTER</span>
+<div class="flex flex-col">
+<label class="font-label-caps text-label-caps text-secondary mb-2" for="summary">CASE OVERVIEW</label>
+<textarea class="input-signature font-body-md text-primary resize-none" id="summary" placeholder="Provide a concise summary of the legal challenges or objectives..." rows="4"></textarea>
+</div>
+</div>
+<!-- Action -->
+<div class="pt-8 flex justify-between items-center">
+<div class="flex items-center gap-2 text-secondary">
+<span class="material-symbols-outlined">verified_user</span>
+<span class="font-label-caps text-label-caps">Secured with 256-bit encryption</span>
+</div>
+<button class="border border-primary bg-background text-primary px-12 py-5 font-label-caps text-label-caps uppercase hover:bg-primary hover:text-on-primary transition-all duration-300 scale-100 hover:scale-[1.02] active:scale-95" type="submit">
+                                Submit Inquiry
+                            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<hr class="border-outline-variant"/>
+</div>
+<!-- Location / Map Section -->
+<section class="max-w-container-max mx-auto px-margin-desktop py-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Our Chambers</h2>
+<p class="font-body-md text-body-md text-secondary mb-8 max-w-md">
+                        Our primary consulting suites are located in the historic financial district, offering a discreet and professional environment for high-level legal strategy.
+                    </p>
+<address class="not-italic space-y-2">
+<p class="font-label-caps text-label-caps text-primary">LONDON OFFICE</p>
+<p class="font-body-lg text-body-lg">12 Savile Row, Mayfair<br/>London W1S 3PQ</p>
+</address>
+</div>
+<div class="bg-surface-variant aspect-video relative overflow-hidden group">
+<img alt="Map location" class="w-full h-full object-cover filter grayscale" data-alt="A high-contrast, black and white aerial photograph of the Mayfair district in London. The image emphasizes geometric street patterns and architectural textures under a bright, overcast sky. The visual style is crisp and editorial, fitting a high-end legal firm's minimalist aesthetic, with a focus on structural clarity and professional atmosphere." data-location="London, United Kingdom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2wioEdAhRfdD-lQ_WipULNdi2SMg8w45d3gOaOTFCkkSp2wdIQ_-LjlKmNctcAqoMvOolpRcJ9rUI4L1OmaxYs_ZYL7uxBReMnPSCRDrU-SfcYHRGxWoLJxRymYy6svm-OsVXgCD0q1_7DMAO3T4ZK5L2yuYrYvkxPRuQA2eYGS5Bb35-ntx5BWoBTTOecRy0ah0VR6Oiqblwk_y3FzskvctQM2R-MoMX-OnLHbOszf5lEPYQq3GEUF9XXzkdXM7sJYKI3ZBYwMk"/>
+<div class="absolute inset-0 bg-primary/5 group-hover:bg-transparent transition-colors duration-500"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-background border-t-2 border-primary w-full">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center px-margin-desktop py-section-gap w-full max-w-container-max mx-auto">
+<div class="mb-10 md:mb-0">
+<div class="font-headline-sm text-headline-sm text-primary mb-4">Sain Associates</div>
+<p class="font-body-md text-body-md text-secondary max-w-xs">Expertise defined by results. Jurisprudence delivered with discretion.</p>
+</div>
+<div class="flex flex-col md:flex-row gap-gutter">
+<div class="flex flex-col gap-2">
+<span class="font-label-caps text-label-caps text-primary mb-2">PRACTICE</span>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-opacity opacity-100 hover:opacity-80" href="services.html">Corporate</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-opacity opacity-100 hover:opacity-80" href="services.html">Wealth Management</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-opacity opacity-100 hover:opacity-80" href="services.html">Litigation</a>
+</div>
+<div class="flex flex-col gap-2">
+<span class="font-label-caps text-label-caps text-primary mb-2">LEGAL</span>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-opacity opacity-100 hover:opacity-80" href="privacy.html">Privacy Policy</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-opacity opacity-100 hover:opacity-80" href="legal.html">Legal Notice</a>
+<a class="font-body-md text-body-md text-secondary hover:text-primary transition-opacity opacity-100 hover:opacity-80" href="terms.html">Terms of Service</a>
+</div>
+</div>
+<div class="mt-12 md:mt-0 md:text-right">
+<p class="font-body-md text-body-md text-secondary">© 2024 Sain Associates. All rights reserved.</p>
+<div class="flex md:justify-end gap-4 mt-4">
+<span class="material-symbols-outlined text-secondary hover:text-primary cursor-pointer">public</span>
+<span class="material-symbols-outlined text-secondary hover:text-primary cursor-pointer">verified</span>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for form submission
+        document.getElementById('consultationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.textContent;
+            btn.textContent = 'TRANSMITTING...';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                btn.textContent = 'INQUIRY RECEIVED';
+                btn.classList.remove('bg-background', 'text-primary');
+                btn.classList.add('bg-primary', 'text-on-primary');
+                
+                // Add success message visually
+                const successDiv = document.createElement('div');
+                successDiv.className = 'mt-8 p-6 border border-primary bg-surface-container animate-pulse';
+                successDiv.innerHTML = `
+                    <p class="font-label-caps text-primary">TRANSMISSION SUCCESSFUL</p>
+                    <p class="font-body-md text-secondary mt-2">A partner will contact you via your secure email within 12 business hours.</p>
+                `;
+                e.target.appendChild(successDiv);
+            }, 1500);
+        });
+
+        // Add "Active Navigation" logic for the page
+        // Since this is the Consultation page, the Consultation link in TopNavBar is highlighted
+    </script>
+<script src="sitewide.js"></script>
+</body></html>
